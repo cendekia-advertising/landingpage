@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,97 +8,434 @@
   <meta name="description" content="Cendekia Advertising melayani percetakan, sablon kaos, spanduk, banner, desain grafis, stiker, label produk, undangan, dan kebutuhan promosi di Pangkep.">
   <meta name="theme-color" content="#102b46">
   <title>Cendekia Advertising | Percetakan & Sablon Pangkep</title>
+
   <style>
-    :root{--navy:#102b46;--blue:#1769aa;--orange:#f59e0b;--ink:#182433;--muted:#64748b;--paper:#f5f8fc;--white:#fff}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(1120px,92%);margin:auto}
-    header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-    .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:20px}
-    .brand{font-size:20px;font-weight:800;letter-spacing:.2px}
-    .brand span{color:#ffc247}
-    .navlinks{display:flex;gap:22px;font-size:14px;color:#e5edf6}
-    .hero{padding:76px 0 88px;position:relative}
-    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff22;border-radius:50%;right:-90px;top:5px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
-    .eyebrow{display:inline-block;background:#ffffff18;border:1px solid #ffffff30;padding:7px 13px;border-radius:30px;font-size:12px;letter-spacing:1px;text-transform:uppercase}
-    h1{font-size:clamp(36px,6vw,62px);line-height:1.08;max-width:760px;margin:20px 0 18px}
-    .hero p{font-size:18px;color:#d8e5f2;max-width:650px;margin:0 0 28px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;font-weight:700;font-size:14px}
-    .btn-primary{background:var(--orange);color:#1e293b}
-    .btn-outline{border:1px solid #ffffff70;color:#fff}
-    .trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;color:#dbe7f3;font-size:13px}
-    .trust b{color:#fff}
-    section{padding:66px 0}
-    .section-head{text-align:center;max-width:680px;margin:0 auto 34px}
-    .kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
-    h2{font-size:clamp(27px,4vw,38px);line-height:1.2;margin:9px 0 12px;color:var(--navy)}
-    .section-head p{color:var(--muted);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .service{background:#fff;border:1px solid #e6edf5;border-radius:16px;padding:23px;box-shadow:0 8px 24px #16324f08}
-    .ico{width:44px;height:44px;border-radius:12px;background:#eaf3fc;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
-    .service h3{margin:0 0 7px;font-size:17px;color:var(--navy)}
-    .service p{margin:0;color:var(--muted);font-size:14px}
-    .band{background:#eaf1f8}
-    .split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
-    .feature-panel{background:linear-gradient(145deg,#102b46,#1b5688);color:#fff;padding:34px;border-radius:20px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between}
-    .feature-panel .big{font-size:34px;font-weight:800;line-height:1.1;max-width:380px}
-    .feature-panel p{color:#d7e6f4;margin-bottom:0}
-    .checklist{padding:0;list-style:none;margin:22px 0}
-    .checklist li{margin:12px 0;color:#43546a}
-    .checklist li:before{content:"✓";color:#0d8a58;font-weight:800;margin-right:10px}
-    .contact-card{background:#fff;border:1px solid #e6edf5;border-radius:18px;padding:28px}
-    .contact-row{padding:13px 0;border-bottom:1px solid #edf1f5}
-    .contact-row:last-child{border:0}
-    .contact-row small{display:block;color:var(--muted);font-size:12px}
-    .contact-row strong{color:var(--navy)}
-    .map{width:100%;height:300px;border:0;border-radius:16px;background:#e2e8f0}
-    .cta{background:var(--navy);color:#fff;text-align:center;padding:55px 20px;border-radius:22px}
-    .cta h2{color:#fff}
-    .cta p{color:#d5e2ef;max-width:620px;margin:0 auto 22px}
-    footer{background:#0b2035;color:#c7d4e2;padding:26px 0;font-size:13px}
-    .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-    .wa{position:fixed;right:20px;bottom:20px;z-index:10;background:#16a34a;color:white;padding:13px 17px;border-radius:40px;font-weight:800;box-shadow:0 8px 25px #0003}
-    @media(max-width:760px){
-      .navlinks{display:none}.hero{padding:58px 0 68px}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.feature-panel{min-height:220px}
+    :root {
+      --navy: #102b46;
+      --blue: #1769aa;
+      --orange: #f59e0b;
+      --ink: #182433;
+      --muted: #64748b;
+      --paper: #f5f8fc;
+      --white: #fff;
     }
-    @media(max-width:500px){.grid{grid-template-columns:1fr}.hero p{font-size:16px}.trust{gap:12px}.wa{right:12px;bottom:12px}}
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--navy);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      gap: 20px;
+      min-height: 76px;
+    }
+
+    /* LOGO CENDEKIA */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      line-height: 0;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 150px;
+      height: auto;
+      max-height: 52px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+      color: #e5edf6;
+    }
+
+    .hero {
+      padding: 76px 0 88px;
+      position: relative;
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border: 1px solid #ffffff22;
+      border-radius: 50%;
+      right: -90px;
+      top: 5px;
+      box-shadow: 0 0 0 45px #ffffff08, 0 0 0 90px #ffffff06;
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #ffffff18;
+      border: 1px solid #ffffff30;
+      padding: 7px 13px;
+      border-radius: 30px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 62px);
+      line-height: 1.08;
+      max-width: 760px;
+      margin: 20px 0 18px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #d8e5f2;
+      max-width: 650px;
+      margin: 0 0 28px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #1e293b;
+    }
+
+    .btn-outline {
+      border: 1px solid #ffffff70;
+      color: #fff;
+    }
+
+    .trust {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      margin-top: 36px;
+      color: #dbe7f3;
+      font-size: 13px;
+    }
+
+    .trust b { color: #fff; }
+
+    section { padding: 66px 0; }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 34px;
+    }
+
+    .kicker {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: clamp(27px, 4vw, 38px);
+      line-height: 1.2;
+      margin: 9px 0 12px;
+      color: var(--navy);
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service {
+      background: #fff;
+      border: 1px solid #e6edf5;
+      border-radius: 16px;
+      padding: 23px;
+      box-shadow: 0 8px 24px #16324f08;
+    }
+
+    .ico {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #eaf3fc;
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      margin-bottom: 14px;
+    }
+
+    .service h3 {
+      margin: 0 0 7px;
+      font-size: 17px;
+      color: var(--navy);
+    }
+
+    .service p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .band { background: #eaf1f8; }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .feature-panel {
+      background: linear-gradient(145deg, #102b46, #1b5688);
+      color: #fff;
+      padding: 34px;
+      border-radius: 20px;
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .feature-panel .big {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.1;
+      max-width: 380px;
+    }
+
+    .feature-panel p {
+      color: #d7e6f4;
+      margin-bottom: 0;
+    }
+
+    .checklist {
+      padding: 0;
+      list-style: none;
+      margin: 22px 0;
+    }
+
+    .checklist li {
+      margin: 12px 0;
+      color: #43546a;
+    }
+
+    .checklist li:before {
+      content: "✓";
+      color: #0d8a58;
+      font-weight: 800;
+      margin-right: 10px;
+    }
+
+    .contact-card {
+      background: #fff;
+      border: 1px solid #e6edf5;
+      border-radius: 18px;
+      padding: 28px;
+    }
+
+    .contact-row {
+      padding: 13px 0;
+      border-bottom: 1px solid #edf1f5;
+    }
+
+    .contact-row:last-child { border: 0; }
+
+    .contact-row small {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .contact-row strong { color: var(--navy); }
+
+    .map {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      border-radius: 16px;
+      background: #e2e8f0;
+    }
+
+    .cta {
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      padding: 55px 20px;
+      border-radius: 22px;
+    }
+
+    .cta h2 { color: #fff; }
+
+    .cta p {
+      color: #d5e2ef;
+      max-width: 620px;
+      margin: 0 auto 22px;
+    }
+
+    footer {
+      background: #0b2035;
+      color: #c7d4e2;
+      padding: 26px 0;
+      font-size: 13px;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .wa {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 10;
+      background: #16a34a;
+      color: white;
+      padding: 13px 17px;
+      border-radius: 40px;
+      font-weight: 800;
+      box-shadow: 0 8px 25px #0003;
+    }
+
+    @media(max-width:760px) {
+      .navlinks { display: none; }
+
+      .hero { padding: 58px 0 68px; }
+
+      .grid { grid-template-columns: 1fr 1fr; }
+
+      .split { grid-template-columns: 1fr; }
+
+      .feature-panel { min-height: 220px; }
+
+      .brand-logo {
+        width: 130px;
+        max-height: 46px;
+      }
+    }
+
+    @media(max-width:500px) {
+      .grid { grid-template-columns: 1fr; }
+
+      .hero p { font-size: 16px; }
+
+      .trust { gap: 12px; }
+
+      .wa {
+        right: 12px;
+        bottom: 12px;
+      }
+
+      .brand-logo {
+        width: 120px;
+        max-height: 42px;
+      }
+    }
   </style>
 </head>
+
 <body>
   <header>
     <div class="wrap">
+
       <nav class="nav">
-        <a class="brand" href="#beranda">
-  <img
-  src="https://cendekia-advertising.github.io/landingpage/assets/images/logo.svg"
-  alt="Logo Cendekia Advertising"
-  style="display:block;width:60px;height:60px;background:#1769aa;padding:5px;object-fit:contain;border:2px solid red;"
->
-  <a class="brand" href="#beranda">
-  <img class="brand-logo"
-       src="assets/images/logo/logo.svg"
-       alt="Cendekia Advertising">
-  <span class="brand-text">
-    CENDEKIA
-    <small>ADVERTISING</small>
-  </span>
-</a>
+        <!-- LOGO: alamat file sudah disesuaikan -->
+        <a class="brand" href="#beranda" aria-label="Cendekia Advertising">
+          <img
+            class="brand-logo"
+            src="./assets/images/logo/logo.svg"
+            alt="Logo Cendekia Advertising">
+        </a>
+
         <div class="navlinks">
-          <a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#lokasi">Lokasi</a><a href="#kontak">Kontak</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#lokasi">Lokasi</a>
+          <a href="#kontak">Kontak</a>
         </div>
       </nav>
+
       <div class="hero" id="beranda">
         <span class="eyebrow">Percetakan • Sablon • Advertising</span>
+
         <h1>Wujudkan kebutuhan cetak dan promosi usaha Anda.</h1>
-        <p>Cendekia Advertising melayani kebutuhan percetakan, sablon kaos, spanduk, banner, desain grafis, dan produk promosi di Pangkep.</p>
+
+        <p>
+          Cendekia Advertising melayani kebutuhan percetakan, sablon kaos,
+          spanduk, banner, desain grafis, dan produk promosi di Pangkep.
+        </p>
+
         <div class="actions">
-          <a class="btn btn-primary" href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20bertanya%20tentang%20layanan." target="_blank" rel="noopener">Hubungi via WhatsApp</a>
-          <a class="btn btn-outline" href="#layanan">Lihat Layanan</a>
+          <a class="btn btn-primary"
+             href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20bertanya%20tentang%20layanan."
+             target="_blank" rel="noopener">
+            Hubungi via WhatsApp
+          </a>
+
+          <a class="btn btn-outline" href="#layanan">
+            Lihat Layanan
+          </a>
         </div>
-        <div class="trust"><span>📍 <b>Pangkajene, Pangkep</b></span><span>☎ <b>0853-4001-2207</b></span><span>✦ Melayani kebutuhan personal, UMKM & instansi</span></div>
+
+        <div class="trust">
+          <span>📍 <b>Pangkajene, Pangkep</b></span>
+          <span>☎ <b>0853-4001-2207</b></span>
+          <span>✦ Melayani kebutuhan personal, UMKM & instansi</span>
+        </div>
       </div>
     </div>
   </header>
@@ -110,16 +448,61 @@
           <h2>Berbagai kebutuhan dalam satu tempat</h2>
           <p>Dari kebutuhan cetak harian hingga media promosi dan identitas usaha.</p>
         </div>
+
         <div class="grid">
-          <article class="service"><div class="ico">🖨️</div><h3>Percetakan</h3><p>Layanan cetak untuk kebutuhan dokumen, materi promosi, dan kebutuhan usaha.</p></article>
-          <article class="service"><div class="ico">👕</div><h3>Sablon Kaos</h3><p>Sablon kaos untuk komunitas, organisasi, kegiatan, dan kebutuhan usaha.</p></article>
-          <article class="service"><div class="ico">🪧</div><h3>Spanduk & Banner</h3><p>Media promosi dan publikasi untuk toko, acara, instansi, dan kegiatan.</p></article>
-          <article class="service"><div class="ico">🎨</div><h3>Desain Grafis</h3><p>Desain visual untuk promosi, publikasi, identitas, dan kebutuhan cetak.</p></article>
-          <article class="service"><div class="ico">🏷️</div><h3>Stiker & Label Produk</h3><p>Stiker dan label untuk kemasan serta identitas produk UMKM.</p></article>
-          <article class="service"><div class="ico">📄</div><h3>Nota, Kop Surat & Undangan</h3><p>Pembuatan nota, kop surat, dan undangan untuk usaha maupun acara.</p></article>
-          <article class="service"><div class="ico">👚</div><h3>Kaos Polos</h3><p>Penyediaan kaos polos untuk kebutuhan pribadi, komunitas, dan sablon.</p></article>
-          <article class="service"><div class="ico">💳</div><h3>Top Up & Pembayaran</h3><p>Layanan top up dan pembayaran berbagai tagihan.</p></article>
-          <article class="service"><div class="ico">🗂️</div><h3>Legalitas Usaha</h3><p>Bantuan administrasi dan pendampingan pengurusan legalitas usaha.</p></article>
+          <article class="service">
+            <div class="ico">🖨️</div>
+            <h3>Percetakan</h3>
+            <p>Layanan cetak untuk kebutuhan dokumen, materi promosi, dan kebutuhan usaha.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">👕</div>
+            <h3>Sablon Kaos</h3>
+            <p>Sablon kaos untuk komunitas, organisasi, kegiatan, dan kebutuhan usaha.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">🪧</div>
+            <h3>Spanduk & Banner</h3>
+            <p>Media promosi dan publikasi untuk toko, acara, instansi, dan kegiatan.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">🎨</div>
+            <h3>Desain Grafis</h3>
+            <p>Desain visual untuk promosi, publikasi, identitas, dan kebutuhan cetak.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">🏷️</div>
+            <h3>Stiker & Label Produk</h3>
+            <p>Stiker dan label untuk kemasan serta identitas produk UMKM.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">📄</div>
+            <h3>Nota, Kop Surat & Undangan</h3>
+            <p>Pembuatan nota, kop surat, dan undangan untuk usaha maupun acara.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">👚</div>
+            <h3>Kaos Polos</h3>
+            <p>Penyediaan kaos polos untuk kebutuhan pribadi, komunitas, dan sablon.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">💳</div>
+            <h3>Top Up & Pembayaran</h3>
+            <p>Layanan top up dan pembayaran berbagai tagihan.</p>
+          </article>
+
+          <article class="service">
+            <div class="ico">🗂️</div>
+            <h3>Legalitas Usaha</h3>
+            <p>Bantuan administrasi dan pendampingan pengurusan legalitas usaha.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -129,18 +512,37 @@
         <div>
           <span class="kicker">Tentang Cendekia</span>
           <h2>Mendukung kebutuhan cetak, promosi, dan usaha lokal.</h2>
-          <p style="color:#64748b">Cendekia Advertising hadir untuk membantu perorangan, pelaku UMKM, komunitas, organisasi, dan instansi memenuhi kebutuhan percetakan serta media promosi.</p>
+
+          <p style="color:#64748b">
+            Cendekia Advertising hadir untuk membantu perorangan, pelaku UMKM,
+            komunitas, organisasi, dan instansi memenuhi kebutuhan percetakan
+            serta media promosi.
+          </p>
+
           <ul class="checklist">
             <li>Layanan percetakan dan advertising</li>
             <li>Kebutuhan sablon dan produk promosi</li>
             <li>Desain grafis dan materi publikasi</li>
             <li>Layanan tambahan untuk kebutuhan usaha</li>
           </ul>
-          <a class="btn btn-primary" style="background:#1769aa;color:white" href="https://wa.me/6285340012207?text=Halo%2C%20saya%20ingin%20konsultasi%20pesanan." target="_blank" rel="noopener">Konsultasikan Pesanan</a>
+
+          <a class="btn btn-primary"
+             style="background:#1769aa;color:white"
+             href="https://wa.me/6285340012207?text=Halo%2C%20saya%20ingin%20konsultasi%20pesanan."
+             target="_blank" rel="noopener">
+            Konsultasikan Pesanan
+          </a>
         </div>
+
         <div class="feature-panel">
-          <div><span class="eyebrow">Cendekia Advertising</span></div>
-          <div><div class="big">Ide Anda, kami bantu wujudkan.</div><p>Percetakan • Sablon • Desain • Media Promosi</p></div>
+          <div>
+            <span class="eyebrow">Cendekia Advertising</span>
+          </div>
+
+          <div>
+            <div class="big">Ide Anda, kami bantu wujudkan.</div>
+            <p>Percetakan • Sablon • Desain • Media Promosi</p>
+          </div>
         </div>
       </div>
     </section>
@@ -152,8 +554,23 @@
           <h2>Lokasi Cendekia Advertising</h2>
           <p>Jl. Jend. Sukowati, Pangkajene, Kabupaten Pangkep, Sulawesi Selatan.</p>
         </div>
-        <iframe class="map" title="Peta Cendekia Advertising" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cendekia%20Advertising%2C%20Jl.%20Jend.%20Sukowati%2C%20Pangkep&output=embed"></iframe>
-        <p style="text-align:center;margin-top:16px"><a class="btn btn-primary" style="background:#1769aa;color:white" href="https://www.google.com/maps/search/?api=1&query=Cendekia%20Advertising%20Jl.%20Jend.%20Sukowati%20Pangkep" target="_blank" rel="noopener">Buka Petunjuk Arah Google Maps</a></p>
+
+        <iframe
+          class="map"
+          title="Peta Cendekia Advertising"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Cendekia%20Advertising%2C%20Jl.%20Jend.%20Sukowati%2C%20Pangkep&output=embed">
+        </iframe>
+
+        <p style="text-align:center;margin-top:16px">
+          <a class="btn btn-primary"
+             style="background:#1769aa;color:white"
+             href="https://www.google.com/maps/search/?api=1&query=Cendekia%20Advertising%20Jl.%20Jend.%20Sukowati%20Pangkep"
+             target="_blank" rel="noopener">
+            Buka Petunjuk Arah Google Maps
+          </a>
+        </p>
       </div>
     </section>
 
@@ -162,14 +579,37 @@
         <div class="cta">
           <span class="kicker" style="color:#ffc247">Hubungi kami</span>
           <h2>Siap membuat pesanan?</h2>
-          <p>Hubungi Cendekia Advertising untuk menanyakan layanan, konsultasi kebutuhan cetak, atau meminta informasi pesanan.</p>
-          <a class="btn btn-primary" href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20memesan." target="_blank" rel="noopener">Chat WhatsApp 0853-4001-2207</a>
+          <p>
+            Hubungi Cendekia Advertising untuk menanyakan layanan,
+            konsultasi kebutuhan cetak, atau meminta informasi pesanan.
+          </p>
+
+          <a class="btn btn-primary"
+             href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20memesan."
+             target="_blank" rel="noopener">
+            Chat WhatsApp 0853-4001-2207
+          </a>
         </div>
       </div>
     </section>
   </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> Cendekia Advertising</span><span>Pangkajene, Kabupaten Pangkep, Sulawesi Selatan</span></div></footer>
-  <a class="wa" href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising" target="_blank" rel="noopener" aria-label="Chat WhatsApp">WhatsApp ↗</a>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Cendekia Advertising</span>
+      <span>Pangkajene, Kabupaten Pangkep, Sulawesi Selatan</span>
+    </div>
+  </footer>
+
+  <a class="wa"
+     href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising"
+     target="_blank" rel="noopener"
+     aria-label="Chat WhatsApp">
+    WhatsApp ↗
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
