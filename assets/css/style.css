@@ -22,6 +22,24 @@ a { color: inherit; text-decoration: none; }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(16,43,70,.08); }
 .nav-wrap { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--navy); }
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-footer .brand-logo {
+  width: 48px;
+  height: 48px;
+}
+
+@media (max-width: 680px) {
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+}
 .brand-symbol { width: 43px; height: 43px; display: grid; place-items: center; border: 3px solid currentColor; border-radius: 50%; font: 900 27px/1 Montserrat,sans-serif; transform: rotate(-12deg); }
 .brand-name { font: 900 16px/.95 Montserrat,sans-serif; letter-spacing: -.04em; }
 .brand-name small { display: block; font-size: 11px; letter-spacing: .12em; margin-top: 5px; }
