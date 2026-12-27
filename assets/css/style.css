@@ -38,9 +38,8 @@ a { color: inherit; text-decoration: none; }
   padding: 4px;
   object-fit: contain;
   flex-shrink: 0;
-  background: #ffffff;
+  background: #1769aa;
   border-radius: 8px;
-}
 }
 
 .brand-text{
