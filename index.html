@@ -1,196 +1,161 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+  <base target="_top">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cendekia Advertising melayani percetakan, sablon kaos, spanduk, banner, desain grafis, stiker, label produk, undangan, dan kebutuhan promosi di Pangkep.">
   <meta name="theme-color" content="#102b46">
-  <meta name="description" content="Cendekia Advertising melayani percetakan, sablon, advertising, desain grafis, dan event organizer di Pangkep.">
-  <title>Cendekia Advertising | Percetakan, Sablon & Advertising</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Cendekia Advertising | Percetakan & Sablon Pangkep</title>
+  <style>
+    :root{--navy:#102b46;--blue:#1769aa;--orange:#f59e0b;--ink:#182433;--muted:#64748b;--paper:#f5f8fc;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:20px}
+    .brand{font-size:20px;font-weight:800;letter-spacing:.2px}
+    .brand span{color:#ffc247}
+    .navlinks{display:flex;gap:22px;font-size:14px;color:#e5edf6}
+    .hero{padding:76px 0 88px;position:relative}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff22;border-radius:50%;right:-90px;top:5px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+    .eyebrow{display:inline-block;background:#ffffff18;border:1px solid #ffffff30;padding:7px 13px;border-radius:30px;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,62px);line-height:1.08;max-width:760px;margin:20px 0 18px}
+    .hero p{font-size:18px;color:#d8e5f2;max-width:650px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;font-weight:700;font-size:14px}
+    .btn-primary{background:var(--orange);color:#1e293b}
+    .btn-outline{border:1px solid #ffffff70;color:#fff}
+    .trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;color:#dbe7f3;font-size:13px}
+    .trust b{color:#fff}
+    section{padding:66px 0}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 34px}
+    .kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+    h2{font-size:clamp(27px,4vw,38px);line-height:1.2;margin:9px 0 12px;color:var(--navy)}
+    .section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:#fff;border:1px solid #e6edf5;border-radius:16px;padding:23px;box-shadow:0 8px 24px #16324f08}
+    .ico{width:44px;height:44px;border-radius:12px;background:#eaf3fc;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+    .service h3{margin:0 0 7px;font-size:17px;color:var(--navy)}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+    .band{background:#eaf1f8}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .feature-panel{background:linear-gradient(145deg,#102b46,#1b5688);color:#fff;padding:34px;border-radius:20px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between}
+    .feature-panel .big{font-size:34px;font-weight:800;line-height:1.1;max-width:380px}
+    .feature-panel p{color:#d7e6f4;margin-bottom:0}
+    .checklist{padding:0;list-style:none;margin:22px 0}
+    .checklist li{margin:12px 0;color:#43546a}
+    .checklist li:before{content:"✓";color:#0d8a58;font-weight:800;margin-right:10px}
+    .contact-card{background:#fff;border:1px solid #e6edf5;border-radius:18px;padding:28px}
+    .contact-row{padding:13px 0;border-bottom:1px solid #edf1f5}
+    .contact-row:last-child{border:0}
+    .contact-row small{display:block;color:var(--muted);font-size:12px}
+    .contact-row strong{color:var(--navy)}
+    .map{width:100%;height:300px;border:0;border-radius:16px;background:#e2e8f0}
+    .cta{background:var(--navy);color:#fff;text-align:center;padding:55px 20px;border-radius:22px}
+    .cta h2{color:#fff}
+    .cta p{color:#d5e2ef;max-width:620px;margin:0 auto 22px}
+    footer{background:#0b2035;color:#c7d4e2;padding:26px 0;font-size:13px}
+    .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .wa{position:fixed;right:20px;bottom:20px;z-index:10;background:#16a34a;color:white;padding:13px 17px;border-radius:40px;font-weight:800;box-shadow:0 8px 25px #0003}
+    @media(max-width:760px){
+      .navlinks{display:none}.hero{padding:58px 0 68px}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.feature-panel{min-height:220px}
+    }
+    @media(max-width:500px){.grid{grid-template-columns:1fr}.hero p{font-size:16px}.trust{gap:12px}.wa{right:12px;bottom:12px}}
+  </style>
 </head>
 <body>
-  <div class="announcement">
-    <div class="container announcement-inner">
-      <span>Solusi kreatif untuk kebutuhan cetak dan promosi usaha Anda</span>
-      <a href="https://wa.me/628516546003" target="_blank" rel="noopener">Konsultasi via WhatsApp <span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-
-  <header class="site-header" id="top">
-    <div class="container nav-wrap">
-<a class="brand" href="#top" aria-label="Cendekia Advertising beranda">
-  <img class="brand-logo" src="assets/images/logo/logo.svg" alt="Logo Cendekia Advertising">
-  <span class="brand-name">CENDEKIA<small>ADVERTISING</small></span>
-</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
-      <nav class="main-nav" id="mainNav">
-        <a href="#top">Beranda</a>
-        <a href="#layanan">Layanan</a>
-        <a href="#produk">Produk</a>
-        <a href="#portfolio">Portofolio</a>
-        <a href="#tentang">Tentang</a>
-        <a class="nav-cta" href="#kontak">Hubungi Kami</a>
+  <header>
+    <div class="wrap">
+      <nav class="nav">
+        <a class="brand" href="#beranda">CENDEKIA <span>ADVERTISING</span></a>
+        <div class="navlinks">
+          <a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#lokasi">Lokasi</a><a href="#kontak">Kontak</a>
+        </div>
       </nav>
+      <div class="hero" id="beranda">
+        <span class="eyebrow">Percetakan • Sablon • Advertising</span>
+        <h1>Wujudkan kebutuhan cetak dan promosi usaha Anda.</h1>
+        <p>Cendekia Advertising melayani kebutuhan percetakan, sablon kaos, spanduk, banner, desain grafis, dan produk promosi di Pangkep.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20bertanya%20tentang%20layanan." target="_blank" rel="noopener">Hubungi via WhatsApp</a>
+          <a class="btn btn-outline" href="#layanan">Lihat Layanan</a>
+        </div>
+        <div class="trust"><span>📍 <b>Pangkajene, Pangkep</b></span><span>☎ <b>0853-4001-2207</b></span><span>✦ Melayani kebutuhan personal, UMKM & instansi</span></div>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-shape hero-shape-one"></div>
-      <div class="hero-shape hero-shape-two"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> PERCETAKAN · SABLON · ADVERTISING · EVENT ORGANIZER</span>
-          <h1>Wujudkan kebutuhan cetak dan <span>promosi usaha Anda.</span></h1>
-          <p class="hero-description">Dari ide hingga menjadi karya. Kami membantu bisnis, komunitas, dan instansi tampil lebih profesional melalui produk cetak dan promosi berkualitas.</p>
-          <div class="hero-actions">
-            <a class="btn btn-orange" href="https://wa.me/628516546003?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener">Konsultasi Sekarang <span>↗</span></a>
-            <a class="btn btn-outline-light" href="#layanan">Jelajahi Layanan</a>
-          </div>
-          <div class="hero-meta">
-            <span><b class="meta-icon">⌖</b> Pangkajene, Pangkep</span>
-            <span><b class="meta-icon">☎</b> 0851-6544-6003</span>
-            <span><b class="meta-icon">✦</b> Personal, UMKM & Instansi</span>
-          </div>
+    <section id="layanan">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Layanan kami</span>
+          <h2>Berbagai kebutuhan dalam satu tempat</h2>
+          <p>Dari kebutuhan cetak harian hingga media promosi dan identitas usaha.</p>
         </div>
-        <div class="hero-visual">
-          <div class="hero-image-main">
-            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1100&q=85" alt="Produk dan materi promosi dengan tampilan profesional">
-          </div>
-          <div class="hero-image-small">
-            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=85" alt="Produk apparel dan kaos">
-          </div>
-          <div class="hero-note"><span class="note-star">✦</span><span><b>Ide jadi nyata.</b><small>Kualitas dan layanan untuk setiap kebutuhan.</small></span></div>
-          <div class="hero-index">01 <i></i> 04</div>
+        <div class="grid">
+          <article class="service"><div class="ico">🖨️</div><h3>Percetakan</h3><p>Layanan cetak untuk kebutuhan dokumen, materi promosi, dan kebutuhan usaha.</p></article>
+          <article class="service"><div class="ico">👕</div><h3>Sablon Kaos</h3><p>Sablon kaos untuk komunitas, organisasi, kegiatan, dan kebutuhan usaha.</p></article>
+          <article class="service"><div class="ico">🪧</div><h3>Spanduk & Banner</h3><p>Media promosi dan publikasi untuk toko, acara, instansi, dan kegiatan.</p></article>
+          <article class="service"><div class="ico">🎨</div><h3>Desain Grafis</h3><p>Desain visual untuk promosi, publikasi, identitas, dan kebutuhan cetak.</p></article>
+          <article class="service"><div class="ico">🏷️</div><h3>Stiker & Label Produk</h3><p>Stiker dan label untuk kemasan serta identitas produk UMKM.</p></article>
+          <article class="service"><div class="ico">📄</div><h3>Nota, Kop Surat & Undangan</h3><p>Pembuatan nota, kop surat, dan undangan untuk usaha maupun acara.</p></article>
+          <article class="service"><div class="ico">👚</div><h3>Kaos Polos</h3><p>Penyediaan kaos polos untuk kebutuhan pribadi, komunitas, dan sablon.</p></article>
+          <article class="service"><div class="ico">💳</div><h3>Top Up & Pembayaran</h3><p>Layanan top up dan pembayaran berbagai tagihan.</p></article>
+          <article class="service"><div class="ico">🗂️</div><h3>Legalitas Usaha</h3><p>Bantuan administrasi dan pendampingan pengurusan legalitas usaha.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip">
-      <div class="container trust-inner">
-        <span>MITRA KREATIF UNTUK</span>
-        <strong>PERSONAL</strong><i></i><strong>UMKM</strong><i></i><strong>PERUSAHAAN</strong><i></i><strong>INSTANSI</strong><i></i><strong>KOMUNITAS</strong>
-      </div>
-    </section>
-
-    <section class="section services-section" id="layanan">
-      <div class="container">
-        <div class="section-heading">
-          <div><span class="eyebrow">APA YANG KAMI KERJAKAN</span><h2>Layanan untuk membuat<br><span>brand Anda lebih menonjol.</span></h2></div>
-          <p>Kami menggabungkan kreativitas, ketelitian, dan proses produksi untuk membantu kebutuhan promosi Anda.</p>
+    <section class="band" id="tentang">
+      <div class="wrap split">
+        <div>
+          <span class="kicker">Tentang Cendekia</span>
+          <h2>Mendukung kebutuhan cetak, promosi, dan usaha lokal.</h2>
+          <p style="color:#64748b">Cendekia Advertising hadir untuk membantu perorangan, pelaku UMKM, komunitas, organisasi, dan instansi memenuhi kebutuhan percetakan serta media promosi.</p>
+          <ul class="checklist">
+            <li>Layanan percetakan dan advertising</li>
+            <li>Kebutuhan sablon dan produk promosi</li>
+            <li>Desain grafis dan materi publikasi</li>
+            <li>Layanan tambahan untuk kebutuhan usaha</li>
+          </ul>
+          <a class="btn btn-primary" style="background:#1769aa;color:white" href="https://wa.me/6285340012207?text=Halo%2C%20saya%20ingin%20konsultasi%20pesanan." target="_blank" rel="noopener">Konsultasikan Pesanan</a>
         </div>
-        <div class="service-grid">
-          <article class="service-card service-featured">
-            <div class="service-icon">▤</div><span class="card-number">01 / PRINT</span>
-            <h3>Percetakan</h3><p>Banner, spanduk, brosur, kartu nama, undangan, stiker, dokumen, dan berbagai kebutuhan cetak.</p>
-            <a href="#kontak">Konsultasikan <span>↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">✳</div><span class="card-number">02 / APPAREL</span>
-            <h3>Sablon & Apparel</h3><p>Kaos komunitas, seragam, polo shirt, tote bag, dan merchandise custom.</p>
-            <a href="#kontak">Konsultasikan <span>↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">◈</div><span class="card-number">03 / CREATIVE</span>
-            <h3>Desain Grafis</h3><p>Identitas visual, desain promosi, materi publikasi, dan kebutuhan desain lainnya.</p>
-            <a href="#kontak">Konsultasikan <span>↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">▧</div><span class="card-number">04 / EVENT</span>
-            <h3>Event Organizer</h3><p>Dukungan perencanaan, publikasi, perlengkapan, dan pelaksanaan kegiatan.</p>
-            <a href="#kontak">Konsultasikan <span>↗</span></a>
-          </article>
+        <div class="feature-panel">
+          <div><span class="eyebrow">Cendekia Advertising</span></div>
+          <div><div class="big">Ide Anda, kami bantu wujudkan.</div><p>Percetakan • Sablon • Desain • Media Promosi</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section products-section" id="produk">
-      <div class="container">
-        <div class="section-heading section-heading-light">
-          <div><span class="eyebrow eyebrow-light">PILIHAN PRODUK</span><h2>Kebutuhan promosi,<br><span>tersedia dalam satu tempat.</span></h2></div>
-          <a class="text-link text-link-light" href="#kontak">Minta penawaran <span>↗</span></a>
+    <section id="lokasi">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Temukan kami</span>
+          <h2>Lokasi Cendekia Advertising</h2>
+          <p>Jl. Jend. Sukowati, Pangkajene, Kabupaten Pangkep, Sulawesi Selatan.</p>
         </div>
-        <div class="product-grid">
-          <a class="product-card product-wide" href="#kontak">
-            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1000&q=85" alt="Materi desain dan cetak">
-            <span class="product-overlay"></span><span class="product-label">01 — MEDIA PROMOSI</span><strong>Banner &<br>Spanduk</strong><span class="product-arrow">↗</span>
-          </a>
-          <a class="product-card" href="#kontak">
-            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="Kaos custom">
-            <span class="product-overlay"></span><span class="product-label">02 — APPAREL</span><strong>Kaos &<br>Sablon</strong><span class="product-arrow">↗</span>
-          </a>
-          <a class="product-card" href="#kontak">
-            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=85" alt="Buku dan produk kertas">
-            <span class="product-overlay"></span><span class="product-label">03 — PRINTING</span><strong>ATK &<br>Dokumen</strong><span class="product-arrow">↗</span>
-          </a>
-        </div>
+        <iframe class="map" title="Peta Cendekia Advertising" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cendekia%20Advertising%2C%20Jl.%20Jend.%20Sukowati%2C%20Pangkep&output=embed"></iframe>
+        <p style="text-align:center;margin-top:16px"><a class="btn btn-primary" style="background:#1769aa;color:white" href="https://www.google.com/maps/search/?api=1&query=Cendekia%20Advertising%20Jl.%20Jend.%20Sukowati%20Pangkep" target="_blank" rel="noopener">Buka Petunjuk Arah Google Maps</a></p>
       </div>
     </section>
 
-    <section class="section about-section" id="tentang">
-      <div class="container about-grid">
-        <div class="about-visual">
-          <img src="https://images.unsplash.com/photo-1455390582262-044c 무?auto=format&fit=crop&w=1000&q=85" alt="Proses kreatif dan perencanaan desain" onerror="this.src='https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=85'">
-          <div class="about-stamp"><b>IDE</b><span>TO</span><b>REALITY</b></div>
-        </div>
-        <div class="about-copy">
-          <span class="eyebrow">TENTANG CENDEKIA</span>
-          <h2>Kreativitas yang<br><span>berorientasi pada hasil.</span></h2>
-          <p>Cendekia Advertising hadir sebagai mitra untuk kebutuhan percetakan, sablon, advertising, desain grafis, dan penyelenggaraan kegiatan. Kami percaya setiap kebutuhan memiliki cerita dan tujuan yang perlu diwujudkan dengan tepat.</p>
-          <div class="about-points">
-            <div><span>01</span><b>Komunikasi jelas</b><small>Kebutuhan dibahas sebelum proses produksi.</small></div>
-            <div><span>02</span><b>Solusi fleksibel</b><small>Menyesuaikan kebutuhan dan skala pekerjaan.</small></div>
-            <div><span>03</span><b>Fokus pada kualitas</b><small>Memperhatikan detail dari desain hingga hasil.</small></div>
-          </div>
-          <a class="btn btn-navy" href="https://wa.me/628516546003" target="_blank" rel="noopener">Kenali layanan kami <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="portfolio-section section" id="portfolio">
-      <div class="container">
-        <div class="section-heading">
-          <div><span class="eyebrow">GALERI INSPIRASI</span><h2>Setiap detail punya<br><span>peran dalam sebuah karya.</span></h2></div>
-          <p>Beberapa visual inspirasi untuk menggambarkan jenis pekerjaan dan produk yang dapat kami bantu.</p>
-        </div>
-        <div class="portfolio-grid">
-          <div class="portfolio-item"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Inspirasi apparel"><span>APPAREL & MERCHANDISE</span></div>
-          <div class="portfolio-item"><img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=900&q=85" alt="Inspirasi desain visual"><span>DESAIN & BRANDING</span></div>
-          <div class="portfolio-item"><img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=900&q=85" alt="Inspirasi kegiatan"><span>EVENT & PUBLIKASI</span></div>
-        </div>
-        <p class="portfolio-disclaimer">Catatan: gambar pada halaman awal merupakan visual ilustrasi, bukan dokumentasi hasil pekerjaan Cendekia Advertising.</p>
-      </div>
-    </section>
-
-    <section class="contact-section" id="kontak">
-      <div class="container contact-wrap">
-        <div><span class="eyebrow eyebrow-light">PUNYA KEBUTUHAN?</span><h2>Mari wujudkan<br>ide Anda bersama kami.</h2><p>Ceritakan kebutuhan cetak atau promosi Anda. Tim kami siap membantu mendiskusikan pilihan yang sesuai.</p></div>
-        <div class="contact-card">
-          <span class="contact-card-label">HUBUNGI CENDEKIA ADVERTISING</span>
-          <a class="contact-phone" href="https://wa.me/628516546003" target="_blank" rel="noopener">0851-6544-6003 <span>↗</span></a>
-          <div class="contact-divider"></div>
-          <p><b>Lokasi</b><br>Pangkajene, Kabupaten Pangkajene dan Kepulauan, Sulawesi Selatan</p>
-          <a class="btn btn-orange btn-full" href="https://wa.me/628516546003?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20meminta%20informasi%20layanan." target="_blank" rel="noopener">Mulai Percakapan WhatsApp ↗</a>
+    <section id="kontak" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta">
+          <span class="kicker" style="color:#ffc247">Hubungi kami</span>
+          <h2>Siap membuat pesanan?</h2>
+          <p>Hubungi Cendekia Advertising untuk menanyakan layanan, konsultasi kebutuhan cetak, atau meminta informasi pesanan.</p>
+          <a class="btn btn-primary" href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising%2C%20saya%20ingin%20memesan." target="_blank" rel="noopener">Chat WhatsApp 0853-4001-2207</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-main">
-      <a class="brand brand-footer" href="#top">
-  <img class="brand-logo" src="assets/images/logo/logo.svg" alt="Logo Cendekia Advertising">
-  <span class="brand-name">CENDEKIA<small>ADVERTISING</small></span>
-</a>
-      <p>Solusi percetakan, sablon, advertising, desain grafis, dan event organizer di Pangkep.</p>
-      <div class="footer-links"><a href="#layanan">Layanan</a><a href="#produk">Produk</a><a href="#portfolio">Portofolio</a><a href="#kontak">Kontak</a></div>
-    </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Cendekia Advertising. All rights reserved.</span><a href="#top">Kembali ke atas ↑</a></div>
-  </footer>
-
-  <script src="assets/js/app.js"></script>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Cendekia Advertising</span><span>Pangkajene, Kabupaten Pangkep, Sulawesi Selatan</span></div></footer>
+  <a class="wa" href="https://wa.me/6285340012207?text=Halo%20Cendekia%20Advertising" target="_blank" rel="noopener" aria-label="Chat WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
