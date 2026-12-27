@@ -22,37 +22,35 @@ a { color: inherit; text-decoration: none; }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(16,43,70,.08); }
 .nav-wrap { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--navy); }
-.brand{
-  display:flex;
-  align-items:center;
-  gap:9px;
-  color:#fff;
-  font-size:19px;
-  font-weight:800;
-  letter-spacing:.2px;
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 800;
 }
 
 .brand-logo {
-  width: 40px;
-  height: 40px;
-  padding: 4px;
+  display: block;
+  width: 105px;
+  height: 36px;
   object-fit: contain;
+  object-position: left center;
   flex-shrink: 0;
-  background: #1769aa;
-  border-radius: 8px;
 }
 
-.brand-text{
-  color:#fff;
-  line-height:1.1;
+.brand-text {
+  color: #fff;
+  line-height: 1.1;
 }
 
-.brand-text small{
-  display:block;
-  color:#ffc247;
-  font-size:10px;
-  letter-spacing:2px;
-  margin-top:4px;
+.brand-text small {
+  display: block;
+  color: #ffc247;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 4px;
 }
 .brand-symbol { width: 43px; height: 43px; display: grid; place-items: center; border: 3px solid currentColor; border-radius: 50%; font: 900 27px/1 Montserrat,sans-serif; transform: rotate(-12deg); }
 .brand-name { font: 900 16px/.95 Montserrat,sans-serif; letter-spacing: -.04em; }
